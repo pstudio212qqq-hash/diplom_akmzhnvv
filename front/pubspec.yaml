@@ -1,0 +1,40 @@
+name: photostudio_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # UI & Utilities
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  url_launcher: ^6.1.12
+  table_calendar: ^3.1.2
+  fl_chart: ^0.68.0
+
+  # State Management & Networking
+  provider: ^6.1.2
+  http: ^1.2.1
+  http_parser: ^4.0.2
+  shared_preferences: ^2.2.3
+  dio: ^5.4.3+1
+  universal_html: ^2.2.4
+  image_picker: ^1.1.2
+  web_socket_channel: ^2.4.5
+  webview_flutter: ^4.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,35 @@
+# Игнорируем Node.js зависимости
+**/node_modules/
+
+# Игнорируем временные файлы Flutter
+flutter_export_environment.sh
+*.flutter-plugins
+*.flutter-plugins-dependencies
+.dart_tool/
+.build/
+.packages
+pubspec.lock
+build/
+
+# Python / Backend
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Секретные файлы — НЕ загружать на GitHub!
+**/.env
+.env
+.env.local
+.env.production
+
+# Загруженные файлы
+web-site/backend/uploads/
+
+# Общие системные файлы
+.DS_Store
+.idea/
+.vscode/
+*.log
